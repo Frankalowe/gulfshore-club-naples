@@ -12,6 +12,7 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="site-header" id="site-header">
@@ -54,6 +55,23 @@
         </div>
         <div class="hero-media">
           <img src="assets/hero-club.jpg" alt="Gulfshore Longevity & Recovery Club training floor in Naples" width="1600" height="1200" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="reel-band" aria-label="Studio video showcase">
+      <div class="container">
+        <div class="reel-frame">
+          <video id="showcase-video" class="reel-video" autoplay muted loop playsinline width="1280" height="720" aria-hidden="true">
+            <source src="assets/showcase.mp4" type="video/mp4">
+          </video>
+          <div class="reel-bar">
+            <div>
+              <span class="reel-kicker">CLUB REEL · FIFTH AVE, NAPLES</span>
+              <span class="reel-title">Strength, Zone-2 & Contrast Therapy</span>
+            </div>
+            <button type="button" class="reel-toggle" data-video-toggle>Pause reel</button>
+          </div>
         </div>
       </div>
     </section>
